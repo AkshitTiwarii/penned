@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Penned contact sheet</title>
+<style>
+body{font:18px/1.5 system-ui,sans-serif;margin:24px;color:#1b1b1f;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cell{border:1px solid #eee;border-radius:8px;height:120px;display:flex;align-items:center;justify-content:center;position:relative;font-size:22px}
+.cell small{position:absolute;left:8px;top:4px;font-size:11px;color:#999}
+h2{margin:28px 0 8px;font-size:16px}
+p.para{max-width:520px;font-size:20px}
+</style></head><body>
+<div id="root"></div>
+<script src="/dist/penned.global.js" data-manual></script>
+<script>
+const q = new URLSearchParams(location.search);
+const penName = q.get('pen') || 'ink', fam = q.get('family'), instant = q.get('anim') !== '1';
+const root = document.getElementById('root');
+const fams = Penned.families;
+for (const f in fams) {
+  if (fam && fam !== f) continue;
+  const h = document.createElement('h2'); h.textContent = fams[f]; root.appendChild(h);
+  const g = document.createElement('div'); g.className = 'grid'; root.appendChild(g);
+  for (const name in Penned.marks) {
+    const m = Penned.marks[name]; if (m.family !== f) continue;
+    const c = document.createElement('div'); c.className = 'cell';
+    c.innerHTML = '<small>' + name + '</small><span>Quick marks</span>';
+    g.appendChild(c);
+    const a = Penned.pen(c.querySelector('span'), { mark: name, pen: penName, on: 'manual', note: m.note ? 'nice' : undefined, color: q.get('color') || '' });
+    a.show({ instant });
+  }
+}
+if (q.get('para')) {
+  const p = document.createElement('p'); p.className = 'para';
+  p.innerHTML = 'A paragraph where <span id="ml">a long phrase wraps across two or even three lines of text so we can see</span> how marks follow it.';
+  root.prepend(p);
+  Penned.pen('#ml', { mark: q.get('para'), pen: penName, on: 'manual' }).show({ instant });
+}
+</script></body></html>
