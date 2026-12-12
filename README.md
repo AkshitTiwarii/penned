@@ -1,4 +1,20 @@
-# Penned
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Penned. Hand-drawn annotations for the web." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/AkshitTiwarii/penned/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-ffe24d?style=flat-square&labelColor=0d0d0d"></a>
+  <a href="https://github.com/AkshitTiwarii/penned/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-ffe24d?style=flat-square&labelColor=0d0d0d&logo=typescript&logoColor=white"></a>
+  <a href="https://github.com/AkshitTiwarii/penned/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/penned?style=flat-square&labelColor=0d0d0d&color=ffe24d"></a>
+  <a href="https://github.com/AkshitTiwarii/penned/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/penned?style=flat-square&labelColor=0d0d0d&color=ffe24d&logo=github&logoColor=white"></a>
+  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-ffe24d?style=flat-square&labelColor=0d0d0d&logo=githubsponsors&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://penned.akshittiwari.cv"><b>Website</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/AkshitTiwarii/penned/issues"><b>Issues</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/sponsors/AkshitTiwarii"><b>Sponsor</b></a>
+</p>
 
 Hand-drawn annotations for the web. Penned underlines, circles, highlights and points at anything on your page, and every stroke draws itself.
 
@@ -243,6 +259,10 @@ npm install
 npm run build   # writes dist/
 npm test        # runs the tests
 ```
+
+## Support
+
+If Penned helps you point at what matters on a page, you can support the work by [sponsoring me on GitHub](https://github.com/sponsors/AkshitTiwarii). A star on this repository also helps other people find it, and bug reports and ideas are welcome in the [issues](https://github.com/AkshitTiwarii/penned/issues).
 
 ## Licence
 
