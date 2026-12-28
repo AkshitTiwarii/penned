@@ -1,3 +1,4 @@
+/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */
 "use client";
 
 // src/react.js

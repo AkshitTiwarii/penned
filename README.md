@@ -1,13 +1,24 @@
-<p align="center">
-  <img src=".github/assets/banner.svg" alt="Penned. Hand-drawn annotations for the web." width="100%">
-</p>
+[![npm](https://img.shields.io/npm/v/penned?style=flat-square)](https://www.npmjs.com/package/penned) [![Weekly downloads](https://img.shields.io/npm/dw/penned?style=flat-square)](https://www.npmjs.com/package/penned) [![Bundle size](https://img.shields.io/bundlephobia/minzip/penned?style=flat-square)](https://bundlephobia.com/package/penned) [![Direct dependencies](https://img.shields.io/badge/dependencies-0-238636?style=flat-square)](https://www.npmjs.com/package/penned?activeTab=dependencies) [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/AkshitTiwarii/penned/blob/main/LICENSE) [![GitHub stars](https://img.shields.io/github/stars/AkshitTiwarii/penned?style=flat-square)](https://github.com/AkshitTiwarii/penned/stargazers)
+
+# Penned
+
+Draw an animated annotation around a page element.
+
+**[Try the live playground](https://penned.akshittiwari.cv)** · [Akshit Tiwari](https://akshittiwari.cv)
+
+```sh
+npm install penned
+```
+
+```js
+import { pen } from 'penned';
+const label = document.body.appendChild(document.createElement('span'));
+label.textContent = 'Remember this';
+pen(label, 'underline brush');
+```
 
 <p align="center">
-  <a href="https://github.com/AkshitTiwarii/penned/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-ffe24d?style=flat-square&labelColor=0d0d0d"></a>
-  <a href="https://github.com/AkshitTiwarii/penned/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-ffe24d?style=flat-square&labelColor=0d0d0d&logo=typescript&logoColor=white"></a>
-  <a href="https://github.com/AkshitTiwarii/penned/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/penned?style=flat-square&labelColor=0d0d0d&color=ffe24d"></a>
-  <a href="https://github.com/AkshitTiwarii/penned/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/penned?style=flat-square&labelColor=0d0d0d&color=ffe24d&logo=github&logoColor=white"></a>
-  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-ffe24d?style=flat-square&labelColor=0d0d0d&logo=githubsponsors&logoColor=white"></a>
+  <img src="https://raw.githubusercontent.com/AkshitTiwarii/penned/main/.github/assets/banner.svg" alt="Penned. Hand-drawn annotations for the web." width="100%">
 </p>
 
 <p align="center">
@@ -267,3 +278,11 @@ If Penned helps you point at what matters on a page, you can support the work by
 ## Licence
 
 Penned is released under the MIT licence. It is made by [Akshit Tiwari](https://akshittiwari.cv).
+
+## More Open-Source Libraries by Akshit Tiwari
+
+[Pocket Worlds](https://pocketworld.akshittiwari.cv) · [Presence](https://presence.akshittiwari.cv) · [Blinkkin](https://blinkkin.akshittiwari.cv) · [Doodlekit](https://doodlekit.akshittiwari.cv)  
+[Chartcoal](https://chartcoal.akshittiwari.cv) · [Decoupage](https://decoupage.akshittiwari.cv) · [Holofoil](https://holofoil.akshittiwari.cv) · [Keyart](https://keyart.akshittiwari.cv)  
+[Lunetta](https://lunetta.akshittiwari.cv) · [Partenza](https://partenza.akshittiwari.cv) · [Toran](https://toran.akshittiwari.cv)
+
+[Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/penned) or follow [@akshittiwarii](https://x.com/akshittiwarii).

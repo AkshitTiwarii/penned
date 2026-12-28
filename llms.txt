@@ -1,0 +1,61 @@
+# penned
+
+> Draw an animated annotation around a page element.
+
+Zero direct runtime dependencies. Peers: react >=17 (optional), svelte >=3 (optional), vue >=3 (optional).
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte. Entry points: penned/react, penned/vue, penned/svelte.
+
+## Install
+
+```sh
+npm install penned
+```
+
+## Quick start
+
+```js
+import { pen } from 'penned';
+const label = document.body.appendChild(document.createElement('span'));
+label.textContent = 'Remember this';
+pen(label, 'underline brush');
+```
+
+## API
+
+```ts
+export function pen(target: string | Element, options?: PenOptions | string): Annotation
+export interface PenOptions {
+  mark?: MarkName | (string & {});
+  pen?: PenName | (string & {});
+  on?: Trigger;
+  color?: ColorName | (string & {});
+  width?: number;
+  rough?: number;
+  speed?: number;
+  delay?: number;
+  duration?: number;
+  padding?: number;
+  seed?: number;
+  repeat?: boolean;
+  stagger?: boolean;
+  fit?: 'auto' | 'text' | 'box';
+  layer?: 'front' | 'back';
+  target?: string | Element;
+  side?: Side;
+  note?: string;
+  noteSize?: number;
+  length?: number;
+  wrap?: number;
+  opacity?: number;
+  motion?: 'auto' | 'always';
+}
+```
+
+See ./types/index.d.ts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://penned.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/penned)
+- [Akshit Tiwari](https://akshittiwari.cv)

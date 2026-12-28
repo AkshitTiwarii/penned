@@ -1,3 +1,5 @@
+/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */
+
 // src/svelte.js
 import { pen as create } from "penned";
 function pen(node, options) {

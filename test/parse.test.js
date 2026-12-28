@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parse, marks, pens, colors, families, defaults, defineMark, definePen, version } from '../src/index.js';
@@ -47,7 +48,7 @@ test('the library ships the marks, pens and colours it promises', () => {
   assert.equal(Object.keys(pens).length, 8);
   assert.equal(Object.keys(colors).length, 16);
   assert.equal(Object.keys(families).length, 11);
-  assert.equal(version, '0.1.0');
+  assert.equal(version, JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')).version);
   assert.equal(defaults.mark, 'underline');
 });
 

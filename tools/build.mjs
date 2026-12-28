@@ -4,7 +4,8 @@ import { gzipSync } from 'node:zlib';
 import { readFileSync, rmSync } from 'node:fs';
 
 rmSync('dist', { recursive: true, force: true });
-const common = { bundle: true, target: 'es2019', legalComments: 'none', logLevel: 'warning' };
+const banner = { js: '/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */' };
+const common = { banner, bundle: true, target: 'es2019', legalComments: 'none', logLevel: 'warning' };
 
 await build({ ...common, entryPoints: ['src/index.js'], format: 'esm', outfile: 'dist/penned.js' });
 await build({ ...common, entryPoints: ['src/index.js'], format: 'cjs', outfile: 'dist/penned.cjs' });
@@ -15,7 +16,7 @@ for (const name of ['react', 'vue', 'svelte']) {
   await build({
     ...common, entryPoints: [`src/${name}.js`], format: 'esm', outfile: `dist/${name}.js`,
     external: ['penned', 'react', 'vue', 'svelte'],
-    banner: name === 'react' ? { js: '"use client";' } : undefined,
+    banner: name === 'react' ? { js: banner.js + '\n"use client";' } : banner,
   });
 }
 await build({ ...common, entryPoints: ['src/auto-start.js'], format: 'esm', outfile: 'dist/auto.js', external: ['penned'] });

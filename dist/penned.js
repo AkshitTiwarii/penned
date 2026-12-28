@@ -1,3 +1,5 @@
+/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */
+
 // src/util.js
 function rng(seed) {
   let s = seed >>> 0;
@@ -2830,7 +2832,7 @@ function prose(root, map) {
 }
 
 // src/index.js
-var version = "0.1.0";
+var version = "0.1.1";
 export {
   auto,
   colors,

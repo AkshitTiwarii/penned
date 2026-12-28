@@ -1,33 +1,31 @@
 {
   "name": "penned",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Hand-drawn annotations for the web. Underlines, circles, highlights, arrows and notes that draw themselves on your text. 285 marks, 8 pens, zero dependencies.",
   "keywords": [
-    "annotation",
     "annotations",
     "hand-drawn",
-    "handdrawn",
-    "sketch",
     "underline",
-    "highlight",
-    "circle",
-    "arrow",
-    "marker",
-    "rough",
-    "notation",
-    "svg",
+    "highlighter",
     "animation",
+    "svg",
     "react",
     "vue",
-    "svelte"
+    "svelte",
+    "zero-dependency",
+    "akshittiwari"
   ],
   "license": "MIT",
-  "author": "Akshit Tiwari (https://akshittiwari.cv)",
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/penned.git"
   },
-  "homepage": "https://github.com/AkshitTiwarii/penned#readme",
+  "homepage": "https://penned.akshittiwari.cv",
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/penned/issues"
   },
@@ -71,7 +69,8 @@
     "types",
     "README.md",
     "LICENSE",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "llms.txt"
   ],
   "scripts": {
     "build": "node tools/build.mjs",
@@ -97,5 +96,15 @@
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "esbuild": "^0.25.12"
-  }
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
 }

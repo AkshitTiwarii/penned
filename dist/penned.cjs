@@ -1,3 +1,4 @@
+/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __getOwnPropNames = Object.getOwnPropertyNames;
@@ -2870,4 +2871,4 @@ function prose(root, map) {
 }
 
 // src/index.js
-var version = "0.1.0";
+var version = "0.1.1";

@@ -140,6 +140,10 @@ export interface Pen {
   get(target: string | Element): Annotation[];
 }
 
+/** Draw an animated annotation around a page element.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export const pen: Pen;
 
 /** Remove every annotation from the matching elements. */

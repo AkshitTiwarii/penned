@@ -611,6 +611,8 @@ function resolve(target) {
  * Annotate one element.
  *   pen(el, 'circle marker red')
  *   pen('#price', { mark: 'underline', pen: 'brush', on: 'hover' })
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
  */
 export function pen(target, opts) {
   const t = resolve(target)[0];

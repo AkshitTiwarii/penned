@@ -1,3 +1,5 @@
+/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */
+
 // src/vue.js
 import { pen as create, parse } from "penned";
 var KEY = "__penned";
