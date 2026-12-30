@@ -1,4 +1,4 @@
-/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */
+/*! penned v0.1.1 | MIT License | https://akshittiwari.cv */
 
 // src/util.js
 function rng(seed) {

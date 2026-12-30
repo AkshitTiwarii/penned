@@ -4,7 +4,8 @@ import { gzipSync } from 'node:zlib';
 import { readFileSync, rmSync } from 'node:fs';
 
 rmSync('dist', { recursive: true, force: true });
-const banner = { js: '/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */' };
+const { name: packageName, version: packageVersion } = JSON.parse((await import('node:fs')).readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+const banner = { js: `/*! ${packageName} v${packageVersion} | MIT License | https://akshittiwari.cv */` };
 const common = { banner, bundle: true, target: 'es2019', legalComments: 'none', logLevel: 'warning' };
 
 await build({ ...common, entryPoints: ['src/index.js'], format: 'esm', outfile: 'dist/penned.js' });

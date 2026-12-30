@@ -1,4 +1,4 @@
-/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */
+/*! penned v0.1.1 | MIT License | https://akshittiwari.cv */
 
 // src/vue.js
 import { pen as create, parse } from "penned";

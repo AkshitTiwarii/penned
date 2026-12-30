@@ -59,3 +59,5 @@ See ./types/index.d.ts for referenced types and overloads.
 - [Playground and docs](https://penned.akshittiwari.cv)
 - [GitHub](https://github.com/AkshitTiwarii/penned)
 - [Akshit Tiwari](https://akshittiwari.cv)
+
+[Canonical documentation](https://akshittiwari.cv/libraries/penned) · [Community showcase](https://akshittiwari.cv/showcase)

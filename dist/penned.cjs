@@ -1,4 +1,4 @@
-/*! penned | MIT License | Akshit Tiwari (https://akshittiwari.cv) */
+/*! penned v0.1.1 | MIT License | https://akshittiwari.cv */
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __getOwnPropNames = Object.getOwnPropertyNames;

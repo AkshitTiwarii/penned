@@ -19,13 +19,13 @@
   "author": {
     "name": "Akshit Tiwari",
     "email": "akshittiwari29@gmail.com",
-    "url": "https://akshittiwari.cv"
+    "url": "https://akshittiwari.cv/libraries/penned"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/penned.git"
   },
-  "homepage": "https://penned.akshittiwari.cv",
+  "homepage": "https://akshittiwari.cv/libraries/penned",
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/penned/issues"
   },
@@ -62,7 +62,11 @@
       "import": "./dist/svelte.js"
     },
     "./global": "./dist/penned.global.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./credit": {
+      "types": "./credit.d.mts",
+      "default": "./credit.mjs"
+    }
   },
   "files": [
     "dist",
@@ -70,7 +74,9 @@
     "README.md",
     "LICENSE",
     "CHANGELOG.md",
-    "llms.txt"
+    "llms.txt",
+    "credit.mjs",
+    "credit.d.mts"
   ],
   "scripts": {
     "build": "node tools/build.mjs",
@@ -104,7 +110,7 @@
     },
     {
       "type": "individual",
-      "url": "https://akshittiwari.cv"
+      "url": "https://akshittiwari.cv/libraries/penned"
     }
   ]
 }
